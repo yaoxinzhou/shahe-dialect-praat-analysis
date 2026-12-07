@@ -1,0 +1,9 @@
+.venv/
+.mplconfig/
+data/*.wav
+data/*_f0.csv
+data/*_f0.png
+results/*_praat_pitch.csv
+__pycache__/
+*.py[cod]
+
